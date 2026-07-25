@@ -1,0 +1,6 @@
+com/example/framework/data/entity/Role.class
+com/example/framework/data/entity/User.class
+com/example/framework/data/config/AutoFillConfig.class
+com/example/framework/data/repository/RoleMapper.class
+com/example/framework/data/repository/UserMapper.class
+com/example/framework/data/config/MybatisPlusConfig.class

@@ -1,0 +1,8 @@
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/dto/RegisterRequest.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/dto/UserDTO.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/service/AuthService.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/controller/AuthController.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/controller/UserController.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/service/UserService.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/dto/JwtResponse.java
+/Users/linzi/Documents/QoderCN/2026-07-23/chat-1/my-first-project/framework-api/src/main/java/com/example/framework/api/dto/LoginRequest.java
